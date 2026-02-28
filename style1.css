@@ -1,0 +1,39 @@
+h1{
+    color:8bab35;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-size: 35px;
+    user-select: none;//
+    -webkit-user-drag: none;
+}
+.section{
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 300px;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+.all{
+    color: 9a9c2c;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-size: 20px;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+.first{
+    font-weight:bolder;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+.more{
+    background-color: 9a9c2c;
+    color: white;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    -webkit-user-drag: none;
+    user-select: none;
+}
+.link{
+    text-decoration-color: 9a9c2c;
+}
